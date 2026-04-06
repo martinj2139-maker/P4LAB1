@@ -1,0 +1,35 @@
+# Jeffrey Martin
+# 05/06/2026
+# P4LAB1
+# Use turtle and loops to draw a square and a triangle
+
+
+# Import the library
+import turtle 
+
+# Create the turtle window and drawing object
+win = turtle.Screen()      
+pen = turtle.Turtle()
+
+
+# Set turtle options
+pen.pensize(5)           # Set the pen width to 5
+pen.pencolor('green')     # Set the pen color to green
+pen.shape('arrow')       # Set the turtle shape to arrow'
+
+
+# while loop that executes 3
+sides = 3
+while sides > 0:
+    pen.forward (100)
+    pen.left (120)
+    sides = sides - 1
+
+# code to draw the shapes
+for side in range (4):              # Loop 4 times to draw a square
+    pen.forward(100)     # Move the turtle forward by 100 units
+    pen.left(90)        # Turn the turtle left by 90 degrees
+
+
+# Wait for user to close window
+win.mainloop()
